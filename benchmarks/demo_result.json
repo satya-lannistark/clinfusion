@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "heldout_accuracy": {
+    "all": 0.79,
+    "without_image": 0.79,
+    "without_wave": 0.75,
+    "without_note": 0.87
+  },
+  "train_size": 240,
+  "test_size": 100,
+  "class1_probability": 0.885494,
+  "feature_contributions": {
+    "image_mean": 0.515126,
+    "wave_mean": 1.09373,
+    "note_pattern_balance": 0.357641
+  },
+  "missing_modalities": [],
+  "qualification": "Fictional pattern class, not a clinical prediction"
+}
