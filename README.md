@@ -63,8 +63,14 @@ See [model integration](docs/model-integration.md). Hosted medical models are no
 
 Target is an artificially generated class, not a medical condition; synthetic accuracy cannot support clinical use. No real images, DICOM parser, medical image encoder or MedGemma weights are included.
 
-## Author and disclosure
+## About the Developer
 
-Satya Lannistark · [Portfolio](https://www.satyalannistark.de) · [GitHub](https://github.com/satya-lannistark).
+**Satya Lannistark — Medical AI Engineer**
 
-This is a new, AI-assisted independent portfolio implementation. The results describe only this repository's reproducible synthetic experiments, not previous or employer-owned research. See [license](LICENSE).
+Independent research and engineering project within the Healthcare Intelligence Lab, exploring multimodal feature fusion, synthetic image, signal and text analysis, and experimental evaluation.
+
+Development incorporates AI-assisted engineering tools. The repository includes executable synthetic demonstrations, automated tests and documented verification. The local software verification suite was executed by Satya Lannistark.
+
+All experiments use synthetic data. No employer-owned research assets or confidential patient information are included.
+
+[Portfolio](https://www.satyalannistark.de) · [GitHub](https://github.com/satya-lannistark) · [MIT License](LICENSE)
